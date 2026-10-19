@@ -2,7 +2,7 @@
 <body>
 <!--StartFragment--><html><head></head><body><h1>Ransomware Recovery Costs: The Real Price Beyond the Ransom Payment</h1>
 <p><em>SMEs vs Enterprises: A Pricing Comparison</em></p>
-<p><strong></strong> Ransomware recovery costs go far beyond the ransom itself. See how the bill differs for SMEs and enterprises, and what you can do to reduce it.</p>
+<p>Ransomware recovery costs go far beyond the ransom itself. See how the bill differs for SMEs and enterprises, and what you can do to reduce it.</p>
 <hr>
 <p>When people hear about a ransomware attack, the first number that comes to mind is the ransom demand. It makes headlines, so it feels like the "price" of the attack. But anyone who has lived through one will tell you the same thing: the ransom is often the smallest part of the bill.</p>
 <p>The real <strong>ransomware recovery costs</strong> show up in the weeks and months that follow: the downtime, the forensic work, the rebuilt systems, the lost customers, and the sleepless nights. Let's break down where the money actually goes, and how the picture changes depending on whether you're a small business or a large enterprise.</p>
@@ -17,7 +17,7 @@
 <li><strong>Security upgrades:</strong> After an attack, most businesses invest heavily in the controls they wish they'd had before.</li>
 <li><strong>The ransom itself (if paid):</strong> Paying doesn't guarantee your data comes back intact, and it doesn't erase any of the costs above.</li>
 </ul>
-<p>If you want a deeper look at how these line items add up, this guide on the <a href="https://www.futurismsecurity.com/blog/cost-of-a-ransomware-attack/">cost of a ransomware attack</a> is a helpful read.</p>
+<p>If you want a deeper look at how these line items add up, this guide on the <a href="https://www.futurismsecurity.com/blog/cost-of-a-ransomware-attack/">cost of a ransomware attack</a> is a helpful read. Prefer to watch instead? <a href="https://youtu.be/TSqjU7k4KqA">This video</a> covers the topic too.</p>
 <h2>Ransomware Recovery Costs for SMEs</h2>
 <p>Small and mid-sized businesses often assume they're too small to be targeted. Attackers know this, and they count on it. SMEs tend to have leaner IT teams, fewer security tools and less tested backup processes, which makes them attractive targets.</p>
 <p>For an SME, the total cost is usually lower in absolute terms than for a large enterprise, but the <strong>impact is proportionally much heavier</strong>. Here's why:</p>
@@ -73,6 +73,11 @@ Overall financial risk | Existential for some | Large, but generally survivable
 </body>
 </html># Ransomware Recovery Costs: The Real Price Beyond the Ransom Payment
 
+*SMEs vs Enterprises: A Pricing Comparison*
+
+Ransomware recovery costs go far beyond the ransom itself. See how the bill differs for SMEs and enterprises, and what you can do to reduce it.
+
+---
 
 When people hear about a ransomware attack, the first number that comes to mind is the ransom demand. It makes headlines, so it feels like the "price" of the attack. But anyone who has lived through one will tell you the same thing: the ransom is often the smallest part of the bill.
 
@@ -90,7 +95,6 @@ Think of a ransomware attack like a house fire. The fire itself is over quickly,
 - **Security upgrades:** After an attack, most businesses invest heavily in the controls they wish they'd had before.
 - **The ransom itself (if paid):** Paying doesn't guarantee your data comes back intact, and it doesn't erase any of the costs above.
 
-If you want a deeper look at how these line items add up, this guide on the [[cost of a ransomware attack](https://www.futurismsecurity.com/blog/cost-of-a-ransomware-attack/)](https://www.futurismsecurity.com/blog/cost-of-a-ransomware-attack/) is a helpful read.
 
 ## Ransomware Recovery Costs for SMEs
 
@@ -157,3 +161,4 @@ The businesses that come out of an attack in the best shape aren't the ones with
 
 ---
 
+**Want to understand your own exposure?** Start with this breakdown of the [[cost of a ransomware attack](https://www.futurismsecurity.com/blog/cost-of-a-ransomware-attack/)] (https://www.futurismsecurity.com/blog/cost-of-a-ransomware-attack/), then consider a [[ransomware readiness assessment](https://www.futurismsecurity.com/services/ransomware-readiness-assessment/)] (https://www.futurismsecurity.com/services/ransomware-readiness-assessment/) to see how prepared you really are.
